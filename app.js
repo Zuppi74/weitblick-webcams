@@ -3,7 +3,15 @@ for(let x=700;x<934;x+=7){
  let y=x<761?180-(x-668)*.42:140-(x-761)*.27
  $('#trees').insertAdjacentHTML('beforeend','<path transform="translate('+x+' '+(y+5)+') scale('+(0.2+(x-700)/200*(1+.45*Math.sin(x)))+')" d="M0 -46L-7 -24H-4L-10 -12H-6L-13 0H13L6 -12H10L4 -24H7Z"/>')
 }
-let favs=new Set(),only=false,region=-1,limit=9
+let favs=new Set(),only=false,region=initialRegion(),limit=9
+function initialRegion(){
+ return location.hash==='#zuercher-oberland'?groups.indexOf('Zürcher Oberland'):-1
+}
+function syncRegion(){
+ const hash=groups[region]==='Zürcher Oberland'?'#zuercher-oberland':''
+ if(location.hash!==hash) history.replaceState(null,'',location.pathname+location.search+hash)
+}
+window.addEventListener('hashchange',()=>{region=initialRegion();only=false;$('input').value='';reset()})
 try{favs=new Set(JSON.parse(localStorage.weitblick||'[]'))}catch{}
 $('nav').innerHTML=['Alle',...groups].map((n,i)=>'<button data-i="'+(i-1)+'">'+n+'</button>').join('')+'<label>'+icon('M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0')+'<input type="search" placeholder="Ort suchen" aria-label="Ort suchen"></label>'
 const normal=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/([aou])e/g,'$1')
@@ -32,7 +40,7 @@ function render(append=false){
  $('#empty span').textContent=only&&!favs.size?'Markiere deine Lieblingskameras mit dem Stern.':'Keine passende Kamera gefunden.'
  $('#refresh').hidden=!players.length
 }
-function reset(){limit=9;render()}
+function reset(){syncRegion();limit=9;render()}
 $('nav').onclick=e=>{if(e.target.dataset.i){region=+e.target.dataset.i;if(region<0){only=false;$('input').value=''}reset()}}
 $('input').oninput=reset
 $('#fav').onclick=()=>{only=!only;region=-1;$('input').value='';reset()}

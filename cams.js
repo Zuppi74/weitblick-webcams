@@ -1,4 +1,4 @@
-const groups=["Albis","Zug & Ägeri","Zürichsee","Zürich","Freiamt & Seetal","Schwyz & Luzern"],cams=[
+const groups=["Albis","Zug & Ägeri","Zürichsee","Zürich","Freiamt & Seetal","Schwyz & Luzern","Zürcher Oberland"],cams=[
  {
   "id": "1731252463",
   "g": 0,
@@ -557,6 +557,198 @@ const groups=["Albis","Zug & Ägeri","Zürichsee","Zürich","Freiamt & Seetal","
   "n": "Oberrieden",
   "t": "Feldmeilen und Meilen",
   "h": "408",
+  "link": false
+ },
+ {
+  "id": "1793871750",
+  "g": 6,
+  "n": "Bachtelturm",
+  "t": "Hinwil",
+  "h": "1’116",
+  "link": false
+ },
+ {
+  "id": "1753712829",
+  "g": 6,
+  "n": "Hörnli",
+  "t": "Fischenthal",
+  "h": "1’132",
+  "link": false
+ },
+ {
+  "id": "1495438469",
+  "g": 6,
+  "n": "Alp Scheidegg",
+  "t": "Wald · Gleitschirmstartplatz",
+  "h": "1’219",
+  "link": false
+ },
+ {
+  "id": "1217940895",
+  "g": 6,
+  "n": "Greifensee",
+  "t": "Blick nach Süden",
+  "h": "435",
+  "link": false
+ },
+ {
+  "id": "1701698875",
+  "g": 6,
+  "n": "Gibswil",
+  "t": "Panoramaloipe · Wald",
+  "h": "908",
+  "link": false
+ },
+ {
+  "id": "1060674958",
+  "g": 6,
+  "n": "Skilift Ghöch",
+  "t": "Bäretswil · untere Kamera",
+  "h": "965",
+  "link": false
+ },
+ {
+  "id": "1292514314",
+  "g": 6,
+  "n": "Skilift Ghöch",
+  "t": "Bäretswil · obere Kamera",
+  "h": "1’019",
+  "link": false
+ },
+ {
+  "id": "1592132837",
+  "g": 6,
+  "n": "Schloss Greifensee",
+  "t": "Greifensee",
+  "h": "439",
+  "link": false
+ },
+ {
+  "id": "1697039295",
+  "g": 6,
+  "n": "Wetzikon",
+  "t": "GZO Spital · Oberwetzikon",
+  "h": "546",
+  "link": false
+ },
+ {
+  "id": "1217940701",
+  "g": 6,
+  "n": "Uster",
+  "t": "Greifensee · Nordwest",
+  "h": "436",
+  "link": false
+ },
+ {
+  "id": "1743782416",
+  "g": 6,
+  "n": "Sunnebad",
+  "t": "Bauma · Gasthof",
+  "h": "862",
+  "link": false
+ },
+ {
+  "id": "1546773270",
+  "g": 6,
+  "n": "Bäretswil",
+  "t": "Langlaufloipe",
+  "h": "800",
+  "link": false
+ },
+ {
+  "id": "1793907439",
+  "g": 6,
+  "n": "Bäretswil",
+  "t": "Ghochstrasse · Auen",
+  "h": "900",
+  "link": false
+ },
+ {
+  "id": "1268682806",
+  "g": 6,
+  "n": "Flugplatz Speck",
+  "t": "Fehraltorf · Kamera 1",
+  "h": "537",
+  "link": false
+ },
+ {
+  "id": "1268600451",
+  "g": 6,
+  "n": "Flugplatz Speck",
+  "t": "Fehraltorf · Kamera 2",
+  "h": "539",
+  "link": false
+ },
+ {
+  "id": "1793918077",
+  "g": 6,
+  "n": "Dürnten",
+  "t": "Bergregion natürli",
+  "h": "568",
+  "link": false
+ },
+ {
+  "id": "1342445257",
+  "g": 6,
+  "n": "Bubikon",
+  "t": "Swiss Golf",
+  "h": "492",
+  "link": false
+ },
+ {
+  "id": "1248354457",
+  "g": 6,
+  "n": "Rüti",
+  "t": "Zürcher Oberland",
+  "h": "464",
+  "link": false
+ },
+ {
+  "id": "1615998320",
+  "g": 6,
+  "n": "Maur",
+  "t": "Ortsansicht",
+  "h": "618",
+  "link": false
+ },
+ {
+  "id": "1737998475",
+  "g": 6,
+  "n": "Maur",
+  "t": "Loorenstrasse",
+  "h": "618",
+  "link": false
+ },
+ {
+  "id": "1384676019",
+  "g": 6,
+  "n": "Hochwacht",
+  "t": "Egg · Greifensee",
+  "h": "805",
+  "link": false
+ },
+ {
+  "id": "1353672994",
+  "g": 6,
+  "n": "Hochwacht",
+  "t": "Egg · Pfannenstiel",
+  "h": "800",
+  "link": false
+ },
+ {
+  "id": "1297525668",
+  "g": 6,
+  "n": "Grafstal",
+  "t": "Lindau",
+  "h": "544",
+  "link": false
+ },
+ {
+  "id": "1462978834",
+  "g": 6,
+  "n": "Gyrenbad",
+  "t": "Turbenthal · Gasthof",
+  "h": "715",
   "link": false
  }
 ]
